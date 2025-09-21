@@ -9,7 +9,7 @@
 
 import {ai} from '@/ai/genkit';
 import {z} from 'genkit';
-import {sendEmail} from '@/src/services/email-service';
+import {sendEmail} from '@/services/email-service';
 
 const InquiryConfirmationInputSchema = z.object({
   fullName: z.string().describe('The full name of the person submitting the inquiry.'),

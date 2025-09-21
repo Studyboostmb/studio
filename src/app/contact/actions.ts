@@ -8,7 +8,7 @@ export const inquirySchema = z.object({
   fullName: z.string().min(2, { message: 'Full name must be at least 2 characters.' }),
   emailAddress: z.string().email({ message: 'Please enter a valid email address.' }),
   phoneNumber: z.string().min(10, { message: 'Please enter a valid phone number.' }),
-  dateRange: z.custom<DateRange>().refine(date => !!date?.from && !!date?.to, 'Please select a check-in and check-out date.'),
+  dateRange: z.custom<DateRange>(),
   numberOfGuests: z.coerce.number().min(1, { message: 'Must have at least 1 guest.' }),
   message: z.string().max(500, 'Message is too long.').optional(),
 });
@@ -47,24 +47,30 @@ export async function submitInquiry(prevState: State, formData: FormData): Promi
   }
 
   const { dateRange } = validated.data;
-  if (dateRange.from && dateRange.to && dateRange.from >= dateRange.to) {
+  
+  if (!dateRange?.from || !dateRange?.to) {
+    return {
+      status: 'error',
+      message: 'Please select a check-in and check-out date.',
+    };
+  }
+
+  if (dateRange.from >= dateRange.to) {
       return {
           status: 'error',
           message: 'Check-out date must be after check-in date.',
       };
   }
 
-
   try {
     const { fullName, emailAddress, phoneNumber, numberOfGuests, message } = validated.data;
     
-    // The refine ensures from and to are present.
     await sendConfirmationEmail({
       fullName,
       emailAddress,
       phoneNumber,
-      checkInDate: dateRange.from!.toLocaleDateString('en-US'),
-      checkOutDate: dateRange.to!.toLocaleDateString('en-US'),
+      checkInDate: dateRange.from.toLocaleDateString('en-US'),
+      checkOutDate: dateRange.to.toLocaleDateString('en-US'),
       numberOfGuests,
       message: message || 'No special requests.',
     });
