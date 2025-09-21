@@ -3,15 +3,21 @@
   "placeholderImages": [
     {
       "id": "hero",
-      "description": "A beautiful, serene hotel exterior view.",
-      "imageUrl": "https://picsum.photos/seed/hotel-exterior/1920/1080",
-      "imageHint": "hotel exterior"
+      "description": "A beautiful, serene hotel exterior view with a warm glow.",
+      "imageUrl": "https://picsum.photos/seed/luxury-hotel-hero/1920/1080",
+      "imageHint": "luxury hotel exterior"
     },
     {
       "id": "map",
       "description": "A map showing the location of Olive Hotel BEED.",
       "imageUrl": "https://picsum.photos/seed/map-location/800/600",
       "imageHint": "map location"
+    },
+    {
+      "id": "about-us",
+      "description": "An elegant and inviting hotel lounge area.",
+      "imageUrl": "https://picsum.photos/seed/hotel-lounge-about/800/600",
+      "imageHint": "elegant hotel lounge"
     }
   ]
 }

@@ -5,7 +5,7 @@ import { useFormState } from 'react-dom';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
-import { CalendarIcon, Loader2, ServerCrash, ThumbsUp } from 'lucide-react';
+import { CalendarIcon, Loader2, ThumbsUp } from 'lucide-react';
 import { format } from 'date-fns';
 
 import { cn } from '@/lib/utils';
@@ -56,7 +56,7 @@ export function InquiryForm() {
   });
 
   useEffect(() => {
-    if (state.status === 'error') {
+    if (state.status === 'error' && state.message) {
       toast({
         title: 'Submission Failed',
         description: state.message,
@@ -65,6 +65,19 @@ export function InquiryForm() {
     }
   }, [state, toast]);
 
+  const handleFormSubmit = (data: z.infer<typeof inquirySchema>) => {
+    const formData = new FormData();
+    Object.entries(data).forEach(([key, value]) => {
+      if (key === 'dateRange' && value) {
+        if (value.from) formData.append('dateRange.from', value.from.toISOString());
+        if (value.to) formData.append('dateRange.to', value.to.toISOString());
+      } else if (value !== null && value !== undefined) {
+        formData.append(key, String(value));
+      }
+    });
+    formAction(formData);
+  };
+  
   if (state.status === 'success') {
     return (
       <div className="flex flex-col items-center justify-center text-center h-full min-h-[400px] bg-secondary/50 rounded-lg p-8">
@@ -80,8 +93,7 @@ export function InquiryForm() {
   return (
     <Form {...form}>
       <form
-        action={formAction}
-        onSubmit={form.handleSubmit(() => formAction(new FormData(form.control.formRef.current!)))}
+        onSubmit={form.handleSubmit(handleFormSubmit)}
         className="space-y-6"
       >
         <FormField
