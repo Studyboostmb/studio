@@ -1,7 +1,6 @@
 'use client';
 
-import { useEffect } from 'react';
-import { useFormState } from 'react-dom';
+import { useEffect, useActionState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
@@ -40,7 +39,7 @@ import type { DateRange } from 'react-day-picker';
 
 export function InquiryForm() {
   const { toast } = useToast();
-  const [state, formAction] = useFormState(submitInquiry, {
+  const [state, formAction] = useActionState(submitInquiry, {
     status: 'idle',
     message: '',
   });
