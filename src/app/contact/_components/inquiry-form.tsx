@@ -34,7 +34,8 @@ import {
 } from '@/components/ui/select';
 import { Textarea } from '@/components/ui/textarea';
 import { useToast } from '@/hooks/use-toast';
-import { inquirySchema, submitInquiry } from '../actions';
+import { submitInquiry } from '../actions';
+import { inquirySchema } from '../schema';
 import type { DateRange } from 'react-day-picker';
 
 export function InquiryForm() {
