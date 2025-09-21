@@ -4,48 +4,48 @@
 
 @layer base {
   :root {
-    --background: 210 40% 98%; /* Very light, almost white cool grey */
-    --foreground: 215 28% 17%; /* Dark blue-grey */
-    --card: 210 40% 98%;
-    --card-foreground: 215 28% 17%;
-    --popover: 210 40% 98%;
-    --popover-foreground: 215 28% 17%;
-    --primary: 45 44% 45%; /* Muted Gold */
-    --primary-foreground: 210 40% 98%;
-    --secondary: 210 40% 96.1%; /* Lighter cool grey */
-    --secondary-foreground: 215 28% 17%;
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215 25% 65%;
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 215 28% 17%;
+    --background: 78 20% 98%; /* Very light, almost white green tint */
+    --foreground: 90 15% 20%; /* Dark, desaturated green */
+    --card: 78 20% 98%;
+    --card-foreground: 90 15% 20%;
+    --popover: 78 20% 98%;
+    --popover-foreground: 90 15% 20%;
+    --primary: 85 45% 45%; /* A rich, natural olive green */
+    --primary-foreground: 80 20% 98%;
+    --secondary: 85 20% 96%; /* Lighter green-grey */
+    --secondary-foreground: 90 15% 20%;
+    --muted: 85 20% 96%;
+    --muted-foreground: 90 10% 55%;
+    --accent: 85 30% 90%; /* A subtle, light green accent */
+    --accent-foreground: 90 15% 20%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
-    --border: 210 40% 94%;
-    --input: 210 40% 94%;
-    --ring: 45 44% 45%;
+    --border: 85 20% 92%;
+    --input: 85 20% 92%;
+    --ring: 85 45% 45%;
     --radius: 0.75rem;
   }
 
   .dark {
-    --background: 215 28% 17%; /* Dark blue-grey */
-    --foreground: 210 40% 98%; /* Light cool grey */
-    --card: 215 28% 17%;
-    --card-foreground: 210 40% 98%;
-    --popover: 215 28% 17%;
-    --popover-foreground: 210 40% 98%;
-    --primary: 45 44% 55%; /* Brighter Gold for dark mode */
-    --primary-foreground: 215 28% 17%;
-    --secondary: 215 28% 21%; /* Slightly lighter dark grey */
-    --secondary-foreground: 210 40% 98%;
-    --muted: 215 28% 21%;
-    --muted-foreground: 215 25% 75%;
-    --accent: 215 28% 21%;
-    --accent-foreground: 210 40% 98%;
+    --background: 90 15% 15%; /* Dark, desaturated green-grey */
+    --foreground: 80 20% 98%; /* Light green-grey */
+    --card: 90 15% 15%;
+    --card-foreground: 80 20% 98%;
+    --popover: 90 15% 15%;
+    --popover-foreground: 80 20% 98%;
+    --primary: 85 45% 55%; /* A brighter olive for dark mode */
+    --primary-foreground: 90 15% 10%;
+    --secondary: 90 15% 20%; /* Slightly lighter dark green */
+    --secondary-foreground: 80 20% 98%;
+    --muted: 90 15% 20%;
+    --muted-foreground: 80 15% 75%;
+    --accent: 90 15% 22%;
+    --accent-foreground: 80 20% 98%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 210 40% 98%;
-    --border: 215 28% 23%;
-    --input: 215 28% 23%;
-    --ring: 45 44% 55%;
+    --border: 90 15% 25%;
+    --input: 90 15% 25%;
+    --ring: 85 45% 55%;
   }
 }
 
