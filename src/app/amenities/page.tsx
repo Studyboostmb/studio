@@ -11,10 +11,10 @@ export default function AmenitiesPage() {
             <div className="container mx-auto px-4 py-16 md:py-24">
                 <div className="text-center">
                     <h1 className="text-4xl md:text-5xl font-bold font-headline text-foreground">
-                        Our Amenities
+                        Our Premier Facilities
                     </h1>
                     <p className="mt-4 text-muted-foreground text-lg max-w-3xl mx-auto">
-                        We offer a wide range of amenities to ensure your stay is as comfortable and enjoyable as possible. From leisure to business, we have you covered.
+                        From our signature rooftop restaurant to the grandest function hall in the city, we provide a range of amenities to make your stay and events unforgettable.
                     </p>
                 </div>
 

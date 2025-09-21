@@ -34,18 +34,17 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/40 to-transparent" />
         <div className="relative z-10 flex flex-col items-center justify-center h-full text-center text-white p-4">
           <p className="mb-4 text-lg tracking-widest uppercase text-primary-foreground/80">
-            A World of Unmatched Luxury
+            Dine, Celebrate, and Stay
           </p>
           <h1 className="text-5xl md:text-7xl font-bold font-headline leading-tight tracking-tight">
-            Experience Tranquility at Olive Hotel BEED
+            Olive Hotel: Rooftop Dining & Grand Events
           </h1>
           <p className="mt-6 max-w-3xl text-lg md:text-xl text-primary-foreground/90">
-            Your serene getaway awaits. Discover comfort, elegance, and
-            unparalleled hospitality in the heart of the city.
+            Experience our stunning Greek-themed rooftop restaurant and host unforgettable events in the city's largest function hall.
           </p>
           <Button asChild size="lg" className="mt-8 rounded-full">
             <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
-              Book Your Stay <ArrowRight className="ml-2" />
+              Inquire Now <ArrowRight className="ml-2" />
             </a>
           </Button>
         </div>
@@ -56,20 +55,15 @@ export default function Home() {
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-2 gap-16 items-center">
             <div className="order-2 md:order-1">
-              <p className="text-primary font-semibold tracking-wider mb-2">DISCOVER OUR STORY</p>
+              <p className="text-primary font-semibold tracking-wider mb-2">HOST YOUR EVENTS</p>
               <h2 className="text-4xl md:text-5xl font-bold font-headline text-foreground mb-6">
-                About Olive Hotel BEED
+                City's Largest Function Hall
               </h2>
               <p className="mt-4 text-muted-foreground text-lg leading-relaxed">
-                Nestled in the heart of the city, Olive Hotel BEED offers a
-                perfect blend of modern luxury and serene comfort. Our mission is
-                to provide an unforgettable experience for every guest, with
-                meticulously designed rooms, top-class amenities, and warm,
-                personal service.
+                With a capacity for 500 guests, our air-conditioned function hall is the perfect venue for weddings, corporate events, and grand celebrations. Our dedicated team will ensure your event is a seamless success from start to finish.
               </p>
               <p className="mt-4 text-muted-foreground text-lg leading-relaxed">
-                Whether you're here for business or leisure, our hotel is your
-                ideal sanctuary for relaxation and rejuvenation.
+                We also offer a unique Veg Greek-themed rooftop restaurant, providing an exquisite dining experience with panoramic city views.
               </p>
             </div>
             <div className="order-1 md:order-2 h-96 w-full relative rounded-lg overflow-hidden shadow-2xl">
@@ -138,11 +132,10 @@ export default function Home() {
         <div className="container mx-auto px-4 text-center">
           <p className="text-primary font-semibold tracking-wider mb-2">FACILITIES</p>
           <h2 className="text-4xl md:text-5xl font-bold font-headline text-foreground">
-            Unmatched Amenities
+            Our Premier Facilities
           </h2>
           <p className="mt-4 text-muted-foreground text-lg max-w-2xl mx-auto">
-            We provide a range of facilities designed to make your stay comfortable,
-            memorable, and truly exceptional.
+            From gourmet dining to grand events, we provide facilities to make your experience exceptional.
           </p>
           <div className="mt-16 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-y-12 gap-x-8">
             {amenities.slice(0, 6).map((amenity) => (
@@ -150,7 +143,7 @@ export default function Home() {
                 <div className="bg-secondary p-5 rounded-full transition-all duration-300 group-hover:bg-primary group-hover:scale-110">
                   <amenity.icon className="w-10 h-10 text-primary transition-colors duration-300 group-hover:text-primary-foreground" />
                 </div>
-                <span className="font-medium text-foreground text-lg">{amenity.name}</span>
+                <span className="font-medium text-center text-foreground text-lg">{amenity.name}</span>
               </div>
             ))}
           </div>

@@ -3,9 +3,9 @@
   "placeholderImages": [
     {
       "id": "hero",
-      "description": "A beautiful, serene hotel exterior view with a warm glow.",
-      "imageUrl": "https://picsum.photos/seed/luxury-hotel-hero/1920/1080",
-      "imageHint": "luxury hotel exterior"
+      "description": "A beautiful, Greek-themed rooftop restaurant at sunset.",
+      "imageUrl": "https://picsum.photos/seed/greek-rooftop-hero/1920/1080",
+      "imageHint": "rooftop restaurant"
     },
     {
       "id": "map",
@@ -15,9 +15,9 @@
     },
     {
       "id": "about-us",
-      "description": "An elegant and inviting hotel lounge area.",
-      "imageUrl": "https://picsum.photos/seed/hotel-lounge-about/800/600",
-      "imageHint": "elegant hotel lounge"
+      "description": "A large, elegantly decorated function hall ready for an event.",
+      "imageUrl": "https://picsum.photos/seed/function-hall-about/800/600",
+      "imageHint": "function hall"
     }
   ]
 }

@@ -11,10 +11,10 @@ export default function GalleryPage() {
             <div className="container mx-auto px-4 py-16 md:py-24">
                 <div className="text-center">
                     <h1 className="text-4xl md:text-5xl font-bold font-headline text-foreground">
-                        Hotel Gallery
+                        Our Gallery
                     </h1>
                     <p className="mt-4 text-muted-foreground text-lg max-w-3xl mx-auto">
-                        Explore the beauty and elegance of Olive Hotel BEED. A visual journey through our stunning interiors, exteriors, and facilities.
+                        Explore our Greek-themed rooftop restaurant, the city's largest function hall, and our elegant rooms.
                     </p>
                 </div>
 

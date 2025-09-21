@@ -49,27 +49,27 @@ export const rooms: Room[] = [
 ];
 
 export const amenities: Amenity[] = [
-  { id: 'swimming-pool', name: 'Swimming Pool', icon: Waves },
-  { id: 'restaurant', name: 'Restaurant', icon: UtensilsCrossed },
+  { id: 'rooftop-restaurant', name: 'Rooftop Restaurant', icon: UtensilsCrossed },
+  { id: 'function-hall', name: 'Large Function Hall', icon: Presentation },
   { id: 'free-wifi', name: 'Free Wi-Fi', icon: Wifi },
-  { id: 'conference-hall', name: 'Conference Hall', icon: Presentation },
   { id: 'air-conditioning', name: 'Air Conditioning', icon: Wind },
   { id: 'room-service', name: 'Room Service', icon: ConciergeBell },
   { id: 'parking', name: 'Free Parking', icon: ParkingCircle },
+  { id: 'swimming-pool', name: 'Swimming Pool', icon: Waves },
   { id: 'beds', name: 'Comfortable Beds', icon: Bed },
 ];
 
 export const galleryImages: GalleryImage[] = [
-  { id: '1', src: 'https://picsum.photos/seed/gallery1/800/600', alt: 'Hotel Lobby', hint: 'hotel lobby' },
-  { id: '2', src: 'https://picsum.photos/seed/gallery2/800/600', alt: 'Hotel Exterior at Night', hint: 'hotel exterior' },
-  { id: '3', src: 'https://picsum.photos/seed/gallery3/800/600', alt: 'Swimming Pool Area', hint: 'swimming pool' },
-  { id: '4', src: 'https://picsum.photos/seed/gallery4/800/600', alt: 'Restaurant Interior', hint: 'restaurant interior' },
-  { id: '5', src: 'https://picsum.photos/seed/gallery5/800/600', alt: 'Deluxe Room View', hint: 'hotel room' },
-  { id: '6', src: 'https://picsum.photos/seed/gallery6/800/600', alt: 'Conference Hall Setup', hint: 'conference hall' },
-  { id: '7', src: 'https://picsum.photos/seed/gallery7/800/600', alt: 'Hotel Garden', hint: 'hotel garden' },
-  { id: '8', src: 'https://picsum.photos/seed/gallery8/800/600', alt: 'Gym Facilities', hint: 'hotel gym' },
-  { id: '9', src: 'https://picsum.photos/seed/gallery9/800/600', alt: 'Suite Living Area', hint: 'hotel suite' },
-  { id: '10', src: 'https://picsum.photos/seed/gallery10/800/600', alt: 'Rooftop View', hint: 'rooftop view' },
-  { id: '11', src: 'https://picsum.photos/seed/gallery11/800/600', alt: 'Spa and Wellness Center', hint: 'spa wellness' },
-  { id: '12', src: 'https://picsum.photos/seed/gallery12/800/600', alt: 'Hotel Facade', hint: 'hotel facade' },
+  { id: '1', src: 'https://picsum.photos/seed/gallery1/800/600', alt: 'Greek themed rooftop restaurant', hint: 'greek restaurant' },
+  { id: '2', src: 'https://picsum.photos/seed/gallery2/800/600', alt: 'Rooftop restaurant at night', hint: 'rooftop dining' },
+  { id: '3', src: 'https://picsum.photos/seed/gallery3/800/600', alt: 'Delicious vegetarian greek food', hint: 'greek food' },
+  { id: '4', src: 'https://picsum.photos/seed/gallery4/800/600', alt: 'Rooftop restaurant ambience', hint: 'restaurant ambiance' },
+  { id: '5', src: 'https://picsum.photos/seed/gallery5/800/600', alt: 'Outdoor seating with city view', hint: 'outdoor seating' },
+  { id: '6', src: 'https://picsum.photos/seed/gallery6/800/600', alt: 'Spacious AC function hall for events', hint: 'function hall' },
+  { id: '7', src: 'https://picsum.photos/seed/gallery7/800/600', alt: 'Function hall setup for a wedding', hint: 'wedding hall' },
+  { id: '8', src: 'https://picsum.photos/seed/gallery8/800/600', alt: 'Large conference in function hall', hint: 'conference room' },
+  { id: '9', src: 'https://picsum.photos/seed/gallery9/800/600', alt: 'Elegant decoration in the event hall', hint: 'event decoration' },
+  { id: '10', src: 'https://picsum.photos/seed/gallery10/800/600', alt: 'Stage setup in the function hall', hint: 'event stage' },
+  { id: '11', src: 'https://picsum.photos/seed/gallery11/800/600', alt: 'Hotel Deluxe Room', hint: 'hotel room' },
+  { id: '12', src: 'https://picsum.photos/seed/gallery12/800/600', alt: 'Hotel Exterior', hint: 'hotel facade' },
 ];
