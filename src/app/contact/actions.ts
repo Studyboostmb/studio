@@ -11,14 +11,6 @@ export const inquirySchema = z.object({
   dateRange: z.custom<DateRange>().refine(date => !!date?.from && !!date?.to, 'Please select a check-in and check-out date.'),
   numberOfGuests: z.coerce.number().min(1, { message: 'Must have at least 1 guest.' }),
   message: z.string().max(500, 'Message is too long.').optional(),
-}).refine((data) => {
-    if (data.dateRange.from && data.dateRange.to) {
-        return data.dateRange.to > data.dateRange.from;
-    }
-    return true;
-}, {
-  message: 'Check-out date must be after check-in date.',
-  path: ['dateRange'],
 });
 
 type State = {
@@ -54,8 +46,17 @@ export async function submitInquiry(prevState: State, formData: FormData): Promi
     };
   }
 
+  const { dateRange } = validated.data;
+  if (dateRange.from && dateRange.to && dateRange.from >= dateRange.to) {
+      return {
+          status: 'error',
+          message: 'Check-out date must be after check-in date.',
+      };
+  }
+
+
   try {
-    const { fullName, emailAddress, phoneNumber, dateRange, numberOfGuests, message } = validated.data;
+    const { fullName, emailAddress, phoneNumber, numberOfGuests, message } = validated.data;
     
     // The refine ensures from and to are present.
     await sendConfirmationEmail({
