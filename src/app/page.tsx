@@ -13,6 +13,9 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 export default function Home() {
   const heroImage = PlaceHolderImages.find((img) => img.id === 'hero');
   const aboutImage = PlaceHolderImages.find((img) => img.id === 'about-us');
+  const whatsappNumber = "8149004200";
+  const whatsappMessage = encodeURIComponent("मला याबद्दल अधिक माहिती मिळू शकेल का?");
+  const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
 
   return (
     <div className="flex flex-col animate-in fade-in duration-500">
@@ -41,9 +44,9 @@ export default function Home() {
             unparalleled hospitality in the heart of the city.
           </p>
           <Button asChild size="lg" className="mt-8 rounded-full">
-            <Link href="/contact">
+            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
               Book Your Stay <ArrowRight className="ml-2" />
-            </Link>
+            </a>
           </Button>
         </div>
       </section>

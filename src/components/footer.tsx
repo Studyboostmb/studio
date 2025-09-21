@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Instagram, Mail, MapPin, TreePine, Phone } from 'lucide-react';
+import { Instagram, Mail, MapPin, TreePine, Phone, MessageSquare } from 'lucide-react';
 import { Button } from './ui/button';
 import { Input } from './ui/input';
 
@@ -12,6 +12,10 @@ const navLinks = [
 ];
 
 export function Footer() {
+  const whatsappNumber = "8149004200";
+  const whatsappMessage = encodeURIComponent("मला याबद्दल अधिक माहिती मिळू शकेल का?");
+  const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
+
   return (
     <footer className="bg-secondary text-secondary-foreground border-t">
       <div className="container pt-16 pb-8 px-4">
@@ -52,8 +56,14 @@ export function Footer() {
                     </li>
                     <li className="flex items-center">
                         <Phone className="w-5 h-5 mr-3 shrink-0 text-primary" />
-                        <a href="tel:+911234567890" className="hover:text-primary transition-colors">
-                        +91 123 456 7890
+                        <a href="tel:+918149004200" className="hover:text-primary transition-colors">
+                          +91 8149004200
+                        </a>
+                    </li>
+                    <li className="flex items-center">
+                        <MessageSquare className="w-5 h-5 mr-3 shrink-0 text-primary" />
+                        <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+                          WhatsApp
                         </a>
                     </li>
                     <li className="flex items-center">

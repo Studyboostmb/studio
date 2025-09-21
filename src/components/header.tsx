@@ -20,6 +20,9 @@ const navLinks = [
 export function Header() {
   const pathname = usePathname();
   const [isSheetOpen, setIsSheetOpen] = React.useState(false);
+  const whatsappNumber = "8149004200";
+  const whatsappMessage = encodeURIComponent("मला याबद्दल अधिक माहिती मिळू शकेल का?");
+  const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
@@ -80,7 +83,7 @@ export function Header() {
         
         <div className="flex flex-1 items-center justify-end">
             <Button asChild>
-                <Link href="/contact">Book an Inquiry</Link>
+                <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">Book an Inquiry</a>
             </Button>
         </div>
       </div>
