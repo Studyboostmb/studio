@@ -47,7 +47,7 @@ export async function submitInquiry(prevState: State, formData: FormData): Promi
     };
   }
 
-  if (dateRange.from >= dateRange.to) {
+  if (dateRange.from.getTime() >= dateRange.to.getTime()) {
       return {
           status: 'error',
           message: 'Check-out date must be after check-in date.',

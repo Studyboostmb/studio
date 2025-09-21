@@ -1,9 +1,9 @@
 'use client';
 
 import { useEffect, useActionState } from 'react';
-import { useForm } from 'react-hook-form';
+import { useForm, useFormState } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
-import { z } from 'zod';
+import type { z } from 'zod';
 import { CalendarIcon, Loader2, ThumbsUp } from 'lucide-react';
 import { format } from 'date-fns';
 
@@ -52,10 +52,19 @@ export function InquiryForm() {
       phoneNumber: '',
       numberOfGuests: 1,
       message: '',
+      dateRange: {
+        from: undefined,
+        to: undefined
+      }
     },
   });
 
+  const { isSubmitting } = useFormState({ control: form.control });
+
   useEffect(() => {
+    if (state.status === 'success') {
+      form.reset();
+    }
     if (state.status === 'error' && state.message) {
       toast({
         title: 'Submission Failed',
@@ -63,7 +72,7 @@ export function InquiryForm() {
         variant: 'destructive',
       });
     }
-  }, [state, toast]);
+  }, [state, toast, form]);
 
   const handleFormSubmit = (data: z.infer<typeof inquirySchema>) => {
     const formData = new FormData();
@@ -230,8 +239,8 @@ export function InquiryForm() {
           )}
         />
 
-        <Button type="submit" className="w-full" disabled={form.formState.isSubmitting}>
-          {form.formState.isSubmitting ? (
+        <Button type="submit" className="w-full" disabled={isSubmitting}>
+          {isSubmitting ? (
             <Loader2 className="mr-2 h-4 w-4 animate-spin" />
           ) : null}
           Submit Inquiry
